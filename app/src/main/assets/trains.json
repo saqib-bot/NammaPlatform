@@ -1,0 +1,133 @@
+[
+  {
+    "trainName": "Gol Gumbaz Express",
+    "station": "Bangalore City",
+    "platform": "2",
+    "arrivalTime": "10:45 AM",
+    "status": "Arriving",
+    "coaches": ["Engine", "General", "Ladies", "S1", "S2", "S3"]
+  },
+  {
+    "trainName": "Shatabdi Express",
+    "station": "Bangalore City",
+    "platform": "1",
+    "arrivalTime": "11:10 AM",
+    "status": "On Time",
+    "coaches": ["Engine", "CC1", "CC2", "CC3", "Executive"]
+  },
+  {
+    "trainName": "Rajdhani Express",
+    "station": "Bangalore City",
+    "platform": "5",
+    "arrivalTime": "12:30 PM",
+    "status": "Delayed",
+    "coaches": ["Engine", "A1", "A2", "B1", "B2", "H1"]
+  },
+  {
+    "trainName": "Kannur Express",
+    "station": "Bangalore City",
+    "platform": "7",
+    "arrivalTime": "01:15 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "S1", "S2", "S3", "General"]
+  },
+
+  {
+    "trainName": "Mysore Express",
+    "station": "Mysore",
+    "platform": "3",
+    "arrivalTime": "12:00 PM",
+    "status": "Delayed",
+    "coaches": ["Engine", "Ladies", "General", "S1", "S2"]
+  },
+  {
+    "trainName": "Chamundi Express",
+    "station": "Mysore",
+    "platform": "2",
+    "arrivalTime": "01:00 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "CC1", "CC2", "General"]
+  },
+  {
+    "trainName": "Kaveri Express",
+    "station": "Mysore",
+    "platform": "4",
+    "arrivalTime": "02:15 PM",
+    "status": "Arriving",
+    "coaches": ["Engine", "S1", "S2", "S3", "Ladies"]
+  },
+  {
+    "trainName": "Tipu Express",
+    "station": "Mysore",
+    "platform": "1",
+    "arrivalTime": "03:20 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "General", "S1", "S2"]
+  },
+
+  {
+    "trainName": "Hampi Express",
+    "station": "Hubli",
+    "platform": "1",
+    "arrivalTime": "11:15 AM",
+    "status": "On Time",
+    "coaches": ["Engine", "General", "S1", "S2", "S3", "S4"]
+  },
+  {
+    "trainName": "Rani Chennamma Express",
+    "station": "Hubli",
+    "platform": "2",
+    "arrivalTime": "12:45 PM",
+    "status": "Arriving",
+    "coaches": ["Engine", "A1", "B1", "S1", "S2"]
+  },
+  {
+    "trainName": "Vijayapura Passenger",
+    "station": "Hubli",
+    "platform": "5",
+    "arrivalTime": "02:10 PM",
+    "status": "Delayed",
+    "coaches": ["Engine", "General", "Ladies", "S1"]
+  },
+  {
+    "trainName": "Udyan Express",
+    "station": "Hubli",
+    "platform": "6",
+    "arrivalTime": "04:00 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "A1", "B1", "B2", "S1", "S2"]
+  },
+
+  {
+    "trainName": "Belagavi Superfast",
+    "station": "Belagavi",
+    "platform": "4",
+    "arrivalTime": "01:30 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "General", "S1", "S2", "S3"]
+  },
+  {
+    "trainName": "Goa Express",
+    "station": "Belagavi",
+    "platform": "3",
+    "arrivalTime": "02:40 PM",
+    "status": "Arriving",
+    "coaches": ["Engine", "A1", "S1", "S2", "General"]
+  },
+  {
+    "trainName": "Sahyadri Express",
+    "station": "Belagavi",
+    "platform": "2",
+    "arrivalTime": "03:15 PM",
+    "status": "Delayed",
+    "coaches": ["Engine", "General", "Ladies", "S1"]
+  },
+  {
+    "trainName": "Mahalaxmi Express",
+    "station": "Belagavi",
+    "platform": "1",
+    "arrivalTime": "05:00 PM",
+    "status": "On Time",
+    "coaches": ["Engine", "A1", "B1", "S1", "S2"]
+  }
+]
